@@ -1,35 +1,35 @@
-# 📦 BarterYuk - Aplikasi Tukar Barang (Marketplace Barter)
+NAMA PEMBUAT : IMA MUHIMMAH FALASIFA
+NPM : 24082010148
 
-**BarterYuk** adalah aplikasi Android berbasis Kotlin yang dirancang untuk mempermudah pengguna dalam melakukan tukar-menukar barang (barter) secara modern. Aplikasi ini menggunakan arsitektur MVVM (Model-View-ViewModel) dan komponen Jetpack terbaru untuk performa yang optimal dan kode yang terstruktur.
+APLIKASI YANG KAMI BANGUN:
+
+yang kami buat adalah aplikasi barter yang bisa mempermudah melakukan tukar-menukar barang secara modern, selain mempermudah orang yang tidak punya uang untuk membeli sesuatu barang atau jasa bisa menukarnya dengan barang lain.
+kami membuat platform ini dengan nama **BARTERYUK** dengan filosofi mengajak masyarakat dari pada menukar barang/jasa tidak punya uang mending **BARTER YUK**.
 
 ---
 
-## 🚀 Fitur Utama
+**Fitur Utama:**
+1. Sistem Registrasi
+2. Sistem Login
+3. Dashboard Marketplace
+4. Manajemen Barang
+5. Detail Barang Dinamin
+6. Profil Pengguna
 
-- **Autentikasi Pengguna**: Sistem Login dan Register (dengan data simulasi/dummy) untuk mengelola profil pengguna.
-- **Dashboard Marketplace**: Tampilan barang-barang terbaru dengan sistem *Dot Indicator* yang interaktif.
+---
+
+**DESKRIPSI FITUR:**
+
+- **SISTEM REGISTRASI**: pendaftaran pengguna dengan mengisi Nama Lengkap, Email, dan Password.
+- **SISTEM LOGIN**: Pengguna yang sudah terdaftar dapat masuk ke dalam sistem menggunakan data Email dan password
+- **Dashboard Marketplace**: Tampilan barang-barang terbaru dengan sistem *Dot Indicator* yang interaktif, yang menampilkan daftar barang terbaru dan navigasi cepat ke fitur lainnya.
 - **Manajemen Barang**: Pengguna dapat menambahkan barang yang ingin ditukar melalui formulir yang mudah digunakan.
 - **Detail Barang Dinamis**: Menampilkan rincian barang dan secara otomatis menyesuaikan tombol aksi (Edit vs Ajukan Barter) berdasarkan kepemilikan.
 - **Profil Pengguna**: Menampilkan informasi akun dan daftar koleksi barang pribadi ("Barang Saya").
-- **Navigasi Terstruktur**: Menggunakan *Jetpack Navigation Component* untuk alur aplikasi yang mulus dan aman.
 
 ---
 
-## 🛠️ Teknologi yang Digunakan
-
-- **Language**: Kotlin 
-- **Architecture**: MVVM (Model-View-ViewModel)
-- **UI Framework**: XML Layouts dengan **ViewBinding**
-- **Navigation**: Jetpack Navigation Component (SafeArgs)
-- **Components**: 
-  - `RecyclerView` (Grid & Horizontal Layout)
-  - `LiveData` & `ViewModel` (State Management)
-  - `CardView` & `Material Components` (Modern UI)
-  - `NestedScrollView` (Smooth Scrolling)
-
----
-
-## 📁 Struktur Proyek
+**Struktur Proyek:**
 
 ```text
 app/src/main/java/com/example/barteryuk/
@@ -48,22 +48,4 @@ app/src/main/java/com/example/barteryuk/
     └── WelcomeFragment.kt      # Splash/Welcome screen
 ```
 
----
 
-## 📖 Cara Penggunaan (Demo)
-
-1. **Awal**: Aplikasi dimulai di halaman `Welcome`. Anda bisa memilih `Login` atau `Daftar`.
-2. **Login**: Gunakan akun admin (`admin@admin.co.id` / `admin123`) atau daftar akun baru.
-3. **Jelajah**: Di `Home`, Anda bisa melihat berbagai barang yang tersedia. Klik salah satu untuk melihat detail.
-4. **Tambah Barang**: Pergi ke menu `Profile`, klik tombol tambah (`+`), isi formulir, dan simpan. Barang akan muncul di "Barang Saya" dan di halaman Home.
-5. **Barter**: Jika Anda melihat barang orang lain di Home, Anda bisa menekan tombol "Ajukan Barter" di halaman Detail.
-
----
-
-## 📝 Catatan Pengembangan
-
-Proyek ini dibuat dengan fokus pada **dokumentasi kode yang bersih (Clean Code)**. Setiap file Kotlin telah dilengkapi dengan komentar detail (KDoc) untuk mempermudah pengembang lain memahami alur logika aplikasi.
-
----
-
-*Dibuat untuk keperluan Tugas/Presentasi Pengembangan Aplikasi Mobile.*
